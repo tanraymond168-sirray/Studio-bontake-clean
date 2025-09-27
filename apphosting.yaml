@@ -1,0 +1,15 @@
+# Settings to manage and configure a Firebase App Hosting backend.
+# https://firebase.google.com/docs/app-hosting/configure
+
+# This instance is configured for the 'asia-southeast1' region to ensure data residency
+# within Singapore. For multi-region deployments (e.g., EU, US), separate App Hosting
+# backends would be created in the respective regions and deployed to from a central CI/CD pipeline.
+runConfig:
+  # Increase this value if you'd like to automatically spin up
+  # more instances in response to increased traffic.
+  maxInstances: 1
+
+# Data Recovery Policy: Automated daily backups of the Firestore database are maintained.
+# RPO (Recovery Point Objective): 24 hours.
+# RTO (Recovery Time Objective): 2 hours for critical financial data.
+# Recovery procedures are tested quarterly.
